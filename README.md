@@ -2,18 +2,18 @@
 
 My journey through **100 Days of Code: The Complete Python Pro Bootcamp**: one project a day, from simple console scripts to GUIs, APIs, web scraping and data science.
 
-![Days completed](https://img.shields.io/badge/days%20completed-20%2F100-blue)
+![Days completed](https://img.shields.io/badge/days%20completed-21%2F100-blue)
 ![Python](https://img.shields.io/badge/python-3.x-yellow)
 
 ## 📊 Progress
 
 ```
-[████░░░░░░░░░░░░░░░░] 20 / 100 days
+[████░░░░░░░░░░░░░░░░] 21 / 100 days
 ```
 
 | Stage | Days | Completed |
 |---|---|---|
-| 🟢 Beginner | 1–14 | 10 |
+| 🟢 Beginner | 1–14 | 11 |
 | 🟡 Intermediate | 15–31 | 5 |
 | 🟠 Intermediate+ | 32–58 | 4 (incl. 2 web) |
 | 🔵 Advanced / Data Science | 59–100 | 1 |
@@ -32,6 +32,7 @@ My journey through **100 Days of Code: The Complete Python Pro Bootcamp**: one p
 | 6 | [Hangman](day6/) | Beginner | while loops, Importing your own modules, Lists and string handling | ✅ |
 | 8 | [Caesar Cipher](day8/) | Beginner | Functions with parameters, ord() / chr(), Loops with conditions | ✅ |
 | 9 | [Private Bidding Auction](day9/) | Beginner | Dictionaries and lists of dicts, Input validation with try / except, Refactored into an Auction class (main_oop.py) | ✅ |
+| 10 | [Calculator](day10/) | Beginner | Functions with outputs, Print vs. return, Storing functions in a dictionary | ✅ |
 | 13 | [Debugging Exercises](day13/) | Beginner | Reading error messages, Reasoning through logic step by step, Order of conditions (see FizzBuzz) | ✅ |
 | 14 | [Higher Lower Game](day14/) | Beginner | Working with lists of dictionaries, Breaking a program into functions, Game loops and scoring | ✅ |
 | 15 | [Coffee Machine (Procedural)](day15/) | Intermediate | Nested dictionaries, Global state, Breaking a problem into steps | ✅ |

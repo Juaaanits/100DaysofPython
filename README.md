@@ -72,7 +72,7 @@ python main.py
 Most projects only use the standard library. Some need extra packages (each day's README lists them):
 
 ```bash
-pip install pandas pyperclip pillow requests beautifulsoup4 numpy matplotlib seaborn jupyter
+pip install -r requirements.txt
 ```
 
 ## ➕ Adding a new day
